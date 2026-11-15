@@ -50,7 +50,7 @@ function Status({ month, empty }: { month: MonthState | undefined; empty: string
     return <p className="daily__empty label">Loading…</p>;
   }
   if (month.status === "error") {
-    return <p className="daily__empty">记录没能加载，稍后再试。</p>;
+    return <p className="daily__empty">记录加载失败，稍后再试。</p>;
   }
   return <p className="daily__empty">{empty}</p>;
 }

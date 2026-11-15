@@ -121,7 +121,7 @@ function Shelf({ shelf }: { shelf: LinkShelfMeta }) {
   if (state.status === "loading") {
     body = <p className="label shelf__empty">Loading…</p>;
   } else if (state.status === "error") {
-    body = <p className="shelf__empty">没能加载，稍后再试。</p>;
+    body = <p className="shelf__empty">加载失败，稍后再试。</p>;
   } else if (shown.length === 0) {
     body = (
       <p className="shelf__empty">

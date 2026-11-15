@@ -68,7 +68,7 @@ export function ProfilePage() {
           <div className="cv">
             <h1 className="sr-only">{profile.title}</h1>
             <p className={state.status === "loading" ? "label" : "profile__error"}>
-              {state.status === "loading" ? "Loading…" : "简介没能加载，稍后再试。"}
+              {state.status === "loading" ? "Loading…" : "简介加载失败，稍后再试。"}
             </p>
           </div>
         )}

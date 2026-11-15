@@ -162,7 +162,7 @@ export function WordDrawPage() {
         : summary;
 
   let display: string;
-  if (phase === "error") display = "没能加载";
+  if (phase === "error") display = "加载失败";
   else if (phase === "loading" || word === null) display = "?";
   else display = word;
 
@@ -222,7 +222,7 @@ export function WordDrawPage() {
           {phase === "done" && word && drawn
             ? `抽到：${word}，来自${drawn.label}`
             : phase === "error"
-              ? "词库没能加载，稍后再试。"
+              ? "词库加载失败，稍后再试。"
               : ""}
         </p>
 
