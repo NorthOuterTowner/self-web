@@ -278,8 +278,6 @@ export function OthersSection() {
           </span>
         </div>
 
-        <p className="others__intro">{others.intro}</p>
-
         {/* ---- The field. Swapped for a list below 760px, where a 5px
                 target is not something a finger can hit. ---- */}
         <div className="others__frame">

@@ -322,7 +322,7 @@ export const skills: StubMeta = {
   slug: "skills",
   title: "Skill与Prompt",
   titleEn: "Skills and prompts",
-  intro: "可复用的Skill与Prompt，按用途归档，便于查找和日常使用。",
+  intro: "此处记录可复用的Skill与Prompt，便于进行查找和日常的使用。",
 };
 
 /* ------------------------------------------------------------------ *
@@ -359,14 +359,14 @@ export const resourceKinds: ResourceKindMeta[] = [
     title: "Skill",
     titleEn: "Skill",
     tone: "fjord",
-    note: "一套可复用的做法：什么时候用、步骤、以及容易踩的地方。",
+    note: "常用的 Skill 内容，也就是所谓的“一套可复用的做法和行为”",
   },
   {
     id: "prompt",
     title: "Prompt",
     titleEn: "Prompt",
     tone: "clay",
-    note: "可以直接抄走的提示词，连同它假设的上下文和已知的失效场景。",
+    note: "自用常用提示词模板。",
   },
 ];
 

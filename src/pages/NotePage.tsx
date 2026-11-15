@@ -178,8 +178,6 @@ export function OthersIndex() {
           </span>
         </header>
 
-        <p className="others__intro">{others.intro}</p>
-
         {groups.map(({ kind, notes }) => (
           <section className="others-index__group" key={kind.id}>
             <p className="toc__heading">

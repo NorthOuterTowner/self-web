@@ -211,8 +211,6 @@ export function RoadmapPage() {
           </span>
         </header>
 
-        <p className="others__intro">{roadmap.intro}</p>
-
         {roadmapErrors.length > 0 && (
           <div className="rm__errors">
             <p className="label">图数据有问题</p>
@@ -274,10 +272,6 @@ export function RoadmapPage() {
           4~5 为可以投入工程，但是需要再进行一些 study；
           6~8 为可以立刻投入使用当中；
           9~10 为精通。
-        </p>
-
-        <p className="rm__note label">
-          悬停或点击一项，看它的前置和后续；跨组的连线只在这时出现。带圆点的项点击锁定后，点框里的 → 读文章。
         </p>
 
         <div className="rm__canvas-wrap" ref={wrap}>
@@ -420,9 +414,6 @@ export function RoadmapPage() {
         </div>
 
         <div className="note__foot">
-          <Link to={roadmapSource.to} className="toc__back">
-            ← 这些掌握程度背后的经历：{roadmapSource.title}
-          </Link>
           <Link to="/" className="toc__back">
             ← 返回首页
           </Link>
