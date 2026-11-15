@@ -468,24 +468,24 @@ export interface LinkShelfMeta extends ResourceEntryMeta {
  */
 export const wordDraw: ResourceEntryMeta = {
   slug: "random",
-  title: "随机选词",
+  title: "随机选词游戏",
   titleEn: "Word draw",
 };
 
 export const linkShelves: LinkShelfMeta[] = [
   {
     slug: "library",
-    title: "资源库",
+    title: "学习资源库",
     titleEn: "Library",
   },
   {
     slug: "tools",
-    title: "工具站",
+    title: "日常工具站",
     titleEn: "Tools",
   },
   {
     slug: "to-read",
-    title: "To Read",
+    title: "Reading List",
     titleEn: "Reading list",
   },
 ];

@@ -793,9 +793,6 @@ export function CardsSection() {
           <h2 className="section-head__title" id="streams-title">
             Three Streams
           </h2>
-          <span className="label section-head__meta">
-            {String(ORDER.length).padStart(2, "0")} / Sections
-          </span>
         </div>
 
         <div className="streams__carousel">
@@ -866,9 +863,6 @@ export function CardsSection() {
 
                   <div className="stream__foot">
                     <span className="stream__count">
-                      <span className="index-num">
-                        {String(posts.length).padStart(2, "0")}
-                      </span>
                       <span className="stream__count-unit">篇</span>
                     </span>
                     <span className="stream__arrow">

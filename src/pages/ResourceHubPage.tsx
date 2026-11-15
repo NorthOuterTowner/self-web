@@ -43,13 +43,6 @@ export function ResourceHubPage() {
     };
   }, []);
 
-  /** The count in the card's corner: fields for the draw, links for a shelf. */
-  const countLabel = (entry: ResourceEntryMeta): string => {
-    if (!getLinkShelf(entry.slug)) return `${randomFieldList.length} Fields`;
-    const n = counts[entry.slug];
-    return n === undefined ? "" : `${n} Links`;
-  };
-
   return (
     <div className="page page--reading">
       <div className="shell hub">
@@ -58,9 +51,6 @@ export function ResourceHubPage() {
             {resourceHub.title}
             <span className="blog__masthead-en">{resourceHub.titleEn}</span>
           </h1>
-          <span className="label blog__masthead-count">
-            {String(resourceEntries.length).padStart(2, "0")} Entries
-          </span>
         </header>
 
         <ul className="hub__grid">
@@ -69,7 +59,6 @@ export function ResourceHubPage() {
               <Link to={resourceEntryPath(entry)} className="hub__card">
                 <span className="hub__top">
                   <span className="label">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="label">{countLabel(entry)}</span>
                 </span>
                 <span className="hub__title">{entry.title}</span>
                 <span className="hub__en">{entry.titleEn}</span>
