@@ -23,6 +23,16 @@
       {
         "title": "OWASP Top 10 for LLM Applications",
         "url": "https://genai.owasp.org/llm-top-10/"
+      },
+      {
+        "title": "Pro Git",
+        "url": "https://git-scm.com/book/zh/v2",
+        "description": "系统学习提交、分支、合并与远程协作"
+      },
+      {
+        "title": "Developer Roadmaps",
+        "url": "https://roadmap.sh/",
+        "description": "计算机科学和软件开发领域的学习路线"
       }
     ]
   },
@@ -33,6 +43,15 @@
         "title": "3GPP Specifications",
         "url": "https://www.3gpp.org/specifications-technologies",
         "description": "3GPP 规范"
+      }
+    ]
+  },
+  {
+    "category": "UI & UX Design",
+    "links":[
+      {
+        "title": "Emoji 大全",
+        "url": "https://emoji6.com/emojiall/en"
       }
     ]
   }
