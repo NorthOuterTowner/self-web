@@ -5,7 +5,7 @@ date: 2026-12-26
 tags: [algorithm, communications]
 ---
 
-TuRBO(Trust Region Bayesian Optimization, 信赖域贝叶斯优化算法) 是一种用于黑盒函数优化的算法，属于贝叶斯优化(Bayesian Optimization, BO) 的重要发展方向。
+TuRBO (Trust Region Bayesian Optimization, 信赖域贝叶斯优化算法) 是一种用于黑盒函数优化的算法，属于贝叶斯优化(Bayesian Optimization, BO) 的重要发展方向。
 
 ## 核心思想
 
